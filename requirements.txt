@@ -1,0 +1,13 @@
+pandas>=2.2.2,<4
+numpy>=1.26.4,<3
+pdfplumber
+scikit-learn==1.10.0
+matplotlib
+seaborn
+plotly
+streamlit
+jupyter
+ipykernel
+nltk
+openpyxl
+xlrd

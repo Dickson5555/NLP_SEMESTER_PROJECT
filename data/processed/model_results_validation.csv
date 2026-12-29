@@ -1,0 +1,6 @@
+,macro-F1,weighted-F1,accuracy,macro-precision,macro-recall
+Logistic Regression,0.953,0.95,0.951,0.966,0.944
+Linear SVM,0.945,0.939,0.939,0.959,0.935
+Complement NB,0.883,0.895,0.898,0.906,0.872
+Multinomial NB,0.841,0.868,0.871,0.874,0.819
+Dummy baseline,0.058,0.103,0.254,0.036,0.143

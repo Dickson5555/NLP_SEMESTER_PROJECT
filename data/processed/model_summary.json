@@ -1,0 +1,31 @@
+{
+  "winner": "Logistic Regression",
+  "validation": {
+    "macro-F1": 0.953,
+    "weighted-F1": 0.95,
+    "accuracy": 0.951,
+    "macro-precision": 0.966,
+    "macro-recall": 0.944
+  },
+  "test": {
+    "macro-F1": 0.961,
+    "weighted-F1": 0.966,
+    "accuracy": 0.966,
+    "macro-precision": 0.958,
+    "macro-recall": 0.969
+  },
+  "rows_train_val_test": [
+    1230,
+    264,
+    264
+  ],
+  "classes": [
+    "Caught/Crushed",
+    "Electrocution",
+    "Fall",
+    "Fire/Explosion",
+    "Other / Rare",
+    "Struck-by Object",
+    "Vehicle/Transport"
+  ]
+}

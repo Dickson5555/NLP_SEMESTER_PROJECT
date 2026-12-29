@@ -1,0 +1,5 @@
+,Multinomial NB,Complement NB,Logistic Regression,Linear SVM
+Raw text,0.907,0.905,0.926,0.934
+NLTK lemmas,0.841,0.883,0.953,0.948
+"Raw text, rule words MASKED",0.704,0.711,0.718,0.668
+"NLTK lemmas, rule words MASKED",0.546,0.569,0.568,0.533

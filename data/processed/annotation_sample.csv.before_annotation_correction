@@ -1,0 +1,144 @@
+incident_id,fiscal_year,employer_address,description,og_relevance,weak_category,is_oil_gas (Y/N),category_annotator1,category_annotator2,contributing_factor
+OSHA-00007,FY15,"Sheehan Pipeline Construction Co., Kevil, KY 42053",Worker struck and killed by falling tree first day on the job.,possible,Struck-by Object,Unclear,Struck-by Object,Not stated,check employer / context
+OSHA-00025,FY15,"NorAm Drilling Company, Greenfield, OK 73043",Worker struck and killed by pin on oil and gas well drilling rig.,likely,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-00093,FY15,"C & J Oilfield Services Inc., Fox, OK 73435",Worker driving tanker truck killed in vehicle collision.,possible,Vehicle/Transport,Y,Vehicle/Transport,Not stated,
+OSHA-00111,FY15,"KS Energy Services LLC, Chicago, IL 60644",Worker fatally engulfed by dirt from truck.,possible,Vehicle/Transport,Unclear,Caught/Crushed,Not stated,differs from keyword draft (Vehicle/Transport); check employer / context
+OSHA-00154,FY15,"Amtrak Beech Grove Maintenance Facility, Beech Grove, IN 46107",Worker welding fuel tank killed when it exploded.,possible,Fire/Explosion,N,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00165,FY15,"Liquid Transfer Georgia Inc., Bainbridge, GA 39817",Worker killed when storage tank containing sodium hydrosulfide exploded.,possible,Fire/Explosion,N,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00176,FY15,"Blastco Texas Inc., Fort Worth, TX 76107",Worker killed in fall from scaffold inside water tank.,possible,Fall,N,Fall,Not stated,
+OSHA-00183,FY15,"AVPOL International LLC, River Rogue, MI 48218",Worker died from burns suffered in diesel pipeline explosion.,possible,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00194,FY15,"Pacific Hide & Fur Depot, Spokane, WA 99214",W orked died from exposure to chlorine gas in storage tank.,possible,Toxic/Asphyxiation,N,Toxic/Asphyxiation,Hazardous Energy / Release,text has typos/glitch
+OSHA-00202,FY15,"Viva Energy Services LLC, Pyote, TX 79777",Three workers servicing well hospitalized for burns resulting from flash fire.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00260,FY15,"National EWP Inc., Soda Springs, ID 83230",Worker fatally crushed between drill rig and pickup truck.,likely,Caught/Crushed,Unclear,Caught/Crushed,Not stated,check employer / context
+OSHA-00263,FY15,"Colorado Timber Resources LLC, Parshall, CO 80468",Worker killed by hydraulic arms of skid- steer.,possible,Other,N,Caught/Crushed,Not stated,differs from keyword draft (Other)
+OSHA-00271,FY15,"Basic Energy Service LP, Dacoma, OK 73731",Worker fatally crushed by service rig.,likely,Caught/Crushed,Y,Caught/Crushed,Not stated,
+OSHA-00292,FY15,"Oil Well Service Company Bakersfield, CA 93311",Worker killed in fall from oil derrick platform.,likely,Fall,Y,Fall,Not stated,
+OSHA-00296,FY15,"Troxell Trailer Manufacturing, Saginaw, TX 76179",Worker killed in presurized tank explosion.,possible,Fire/Explosion,N,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00333,FY15,"Statewide Contracting Group Corp., Brooklyn, NY 11201",Three workers hospitalized when tank exploded.,possible,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-00337,FY15,"C & J Well Services, Huntsville, TX 77320",Worker struck and killed by pipe being uloaded from truck.,possible,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-00357,FY15,"Lubbock Plains Pump Company Inc., Fritch, TX 79036",Worker covering underground tank killed when excavation collapsed.,possible,Caught/Crushed,Unclear,Caught/Crushed,Not stated,check employer / context
+OSHA-00368,FY15,"Vital Earth Resources Inc., Big Sandy, TX 75755",Worker fatally crushed by engine component of skid steer loader.,possible,Caught/Crushed,N,Caught/Crushed,Not stated,
+OSHA-00373,FY15,"A&D Dirt Works and Welding Services, White Deer, TX 79097",Worker hospitalized with third-degree burns from ruptured natural gas line.,likely,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-00391,FY15,"Shrack Drilling Co., Selma, CA 93662",Worker struck and killed by pipe that fell from truck during loading.,possible,Fall,Unclear,Struck-by Object,Not stated,differs from keyword draft (Fall); check employer / context
+OSHA-00394,FY15,"Agave Energy Company, Artesia, NM 88210",Worker killed in motor vehicle collision.,possible,Vehicle/Transport,Unclear,Vehicle/Transport,Not stated,check employer / context
+OSHA-00416,FY15,"Siferd Plumbing Heating & A/C Services Co. LLC, Arcadia, OH 44804",Worker ashyxiated by gas in wastewater treatment system tank.,possible,Other,N,Toxic/Asphyxiation,Hazardous Energy / Release,differs from keyword draft (Other)
+OSHA-00439,FY15,"BRG Energy Inc., Buffalo, TX 75831",Worker electrocuted when forklift boom contacted energized power line.,possible,Electrocution,Unclear,Electrocution,Hazardous Energy / Release,check employer / context
+OSHA-00505,FY15,"Steinberger Drilling Company LTD, Quanah, TX 79252",Worker struck and killed by drill casing.,possible,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-00528,FY15,"Quasar Energy Group, Sheffield Lake, OH 44054",Worker killed in fall from roof.,possible,Fall,Unclear,Fall,Not stated,check employer / context
+OSHA-00547,FY15,"H & K Well Service LLC, Freer, TX 78357",Worker killed after falling into point of operation of drill cable line.,possible,Struck-by Object,Y,Caught/Crushed,Not stated,differs from keyword draft (Struck-by Object)
+OSHA-00550,FY15,"Tesei Petroleum, Inc., Madera, CA 93636",T h r e e w o r k e r s h o s p i t a l i z e d when p r o p a n e t a n k i g n ited.,possible,Other,Unclear,Fire/Explosion,Hazardous Energy / Release,differs from keyword draft (Other); text has typos/glitch; check employer / context
+OSHA-00575,FY15,"Energy Transfer Partners, Jal, New Mexico 88252",Worker suffered fatal burns in pump room.,possible,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00579,FY15,"E.E. Hall, Inc., Kettleman City, CA 93239",Worker killed in oil tank explosion.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00584,FY15,"Asphalt Refining & Technology Company LLC, Douglasville, GA 30134",Worker died from hydrogen sulfide exposure.,likely,Toxic/Asphyxiation,Y,Toxic/Asphyxiation,Hazardous Energy / Release,
+OSHA-00593,FY15,"Louisiana Crane and Construction LLC, Kermit, TX 79745",Worker struck and killed by plug ejected from pressurized pipeline.,possible,Struck-by Object,Unclear,Struck-by Object,Hazardous Energy / Release,check employer / context
+OSHA-00599,FY15,"Public Works Dept - County of Fresno, Fresno, CA 93722",E l e v e n w orkers hospitalized for burns after natrual gas pipeline exploded.,possible,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-00608,FY15,"Nebraska Railcar Cleaning Services LLC, Omaha, NE 68108",Two workers killed in explosion of tanker containing petroleum waste.,likely,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-00636,FY15,"Auto Gas & Bayview Inc., Bayview Gardens, IL 61611",Worker killed during robbery.,possible,Other,N,Other,Not stated,
+OSHA-00644,FY15,"SCI Welding Oilfield Services, Inc., Altamont, UT 84001",Worker struck and killed by part of oil drill assembly.,likely,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-00647,FY15,"IOS Inspection Oilfield Services, Houston, TX 77049",Worker struck and killed by pipes that rolled off truck rack.,possible,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-00667,FY15,"Sushi Park, New York, NY 10003",Worker killed in gas explosion.,possible,Fire/Explosion,N,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00673,FY15,"Reliance Well Service Inc., Fairfield, TX 75840",Worker struck and killed by machine parts when drill line broke.,possible,Struck-by Object,Y,Struck-by Object,Equipment / Mechanical Failure,
+OSHA-00684,FY15,"Southeastern Sash & Door Inc., Fort Walton Beach, FL 32548",Worker changing oil on truck killed when vehicle lunged forward.,possible,Vehicle/Transport,N,Vehicle/Transport,Not stated,
+OSHA-00689,FY15,"Quality Steel Corporation, Thomasville, GA 31792",Worker loading truck struck and killed by falling propane tank.,possible,Struck-by Object,N,Struck-by Object,Not stated,
+OSHA-00712,FY15,"NRG Energy Inc., Jewett, TX 75846",Worker struck and killed by motor vehicle.,possible,Struck-by Object,N,Vehicle/Transport,Not stated,differs from keyword draft (Struck-by Object)
+OSHA-00719,FY15,"Mason Well Service, Midkiff, TX 79755",Three workers killed in oil well explosion.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00752,FY15,"New Jersey Natural Gas, Stafford Township, NJ 08050",Six workers hospitalized in a natural gas main explosion.,likely,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-00767,FY15,"Overflow Energy LLC, Cheyenne, OK 73628",Worker killed in tank explosion.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00775,FY15,"Stellar Management, Inc. dba QS, Chattanooga, TN 37403",Worker killed by auger after being pulled by machinery into empty chiller tank.,possible,Other,N,Caught/Crushed,Not stated,differs from keyword draft (Other)
+OSHA-00799,FY15,"Mercer Well Service, Loving, NM 88256",Worker struck and killed by falling pipe.,possible,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-00802,FY15,"Skaggs Energy, Inc., Louisa, KY 41230",Worker electrocuted when boom of oil well service rig contacted powerline.,likely,Electrocution,Y,Electrocution,Hazardous Energy / Release,
+OSHA-00811,FY15,"Mendel and Company, Denver, CO 80204",Three workers hospitalized after being overcome by CO gas.,possible,Toxic/Asphyxiation,N,Toxic/Asphyxiation,Hazardous Energy / Release,
+OSHA-00818,FY15,"MAAC Machinery Co. Inc., Carol Stream, CAROL STREAM IL 60188",Worker struck and killed by water tank when it ruptured.,possible,Struck-by Object,N,Struck-by Object,Equipment / Mechanical Failure,
+OSHA-00836,FY15,"JWT Well Services, Nora, VA 24272",Worker killed when vehicle ran down embankment.,possible,Vehicle/Transport,Y,Vehicle/Transport,Not stated,
+OSHA-00837,FY15,"Mass Resources Inc., Jonesville, LA 71343",Worker struck and killed by wrench.,possible,Struck-by Object,Unclear,Struck-by Object,Not stated,check employer / context
+OSHA-00839,FY15,"Matrix Service Company, Westlake, LA 70669",Worker killed by fuel tank that fell from forklift.,possible,Fall,Unclear,Struck-by Object,Not stated,differs from keyword draft (Fall); check employer / context
+OSHA-00870,FY15,"C & D Oilfield Services Inc., Dickinson, ND 58601",Worker died from atmospheric exposure to tank battery.,likely,Other,Y,Toxic/Asphyxiation,Hazardous Energy / Release,differs from keyword draft (Other)
+OSHA-00890,FY15,"W H Reeves & Co Inc., Evans, GA 30809",Worker fatally crushed by fracking storage tank that fell from trailer.,likely,Fall,Y,Struck-by Object,Not stated,differs from keyword draft (Fall)
+OSHA-00895,FY15,"Basic Energy Services LP, Buffalo, WY 82834",Worker killed in fall from well service rig derrick.,likely,Fall,Y,Fall,Not stated,
+OSHA-00920,FY15,"Clean Fuels Inc., Daytona Beach, FL 32119",Worker died from carbon monoxide asphyxiation after falling into pump well.,possible,Toxic/Asphyxiation,Unclear,Toxic/Asphyxiation,Hazardous Energy / Release,check employer / context
+OSHA-00942,FY15,"Latshaw Drilling Company LLC, Garden City, TX 79739",Worker fatally crushed between iron roughneck and pipe.,possible,Caught/Crushed,Y,Caught/Crushed,Not stated,
+OSHA-00948,FY15,"Dan D Drilling Corporation, Coalgate, OK 74538",Two workers killed in drilling rig flash fire.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-00950,FY15,"Kingsley Constructors Inc., Carrizon Springs, TX 78834",Worker struck and killed by pressurized pipeline enclosure door.,possible,Struck-by Object,Unclear,Struck-by Object,Not stated,check employer / context
+OSHA-00968,FY15,"Fort Berthold Services LLC, Manning, ND 58642",Worker fatally crushed between semi trailer and water tank.,possible,Caught/Crushed,Unclear,Caught/Crushed,Not stated,check employer / context
+OSHA-00978,FY15,"RBC Energy Services LLC, Goliad, TX 77963",Worker struck and killed by pry bar.,possible,Struck-by Object,Unclear,Struck-by Object,Not stated,check employer / context
+OSHA-00979,FY15,"Texas Hvac Installers, Dallas, TX 75201",Three workers asphyxiated from smoke in underground tank.,possible,Toxic/Asphyxiation,N,Toxic/Asphyxiation,Hazardous Energy / Release,
+OSHA-00989,FY15,"Sun Well Service Inc., Williston, ND 58801",Worker killed in fall from ladder.,possible,Fall,Y,Fall,Not stated,
+OSHA-01016,FY15,"Precision Drilling LP, Alma, WV 26320",Worker struck and killed by end loader.,possible,Struck-by Object,Y,Vehicle/Transport,Not stated,differs from keyword draft (Struck-by Object)
+OSHA-01020,FY15,"Memphis Light, Gas & Water Department, Memphis, TN 38103",Three workers hospitalized following explosion of gas main.,likely,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-01053,FY15,"Nabors Drilling USA LP, Williston, ND 58801",Worker died after slipping on icy rig mat.,likely,Other,Y,Fall,Environmental / Weather,differs from keyword draft (Other)
+OSHA-01061,FY15,"Reserve Drilling Inc., Big Spring, TX 79720",Worker killed in fall from derrick.,likely,Fall,Y,Fall,Not stated,
+OSHA-01062,FY15,"Texas Energy Services LLC, Ozona, TX 76943",Worker killed in vehicle collision.,possible,Vehicle/Transport,Unclear,Vehicle/Transport,Not stated,check employer / context
+OSHA-01064,FY15,"Helmerich & Payne Inc., Kenedy, TX 78119",Worker killed in fall on drilling rig.,likely,Fall,Y,Fall,Not stated,
+OSHA-01067,FY15,"Integrity Well Service LLC, Carlsbad, NM 88220",One worker killed and three hospitalized in gas well explosion.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-01078,FY15,"Buffalo Gap Instrumentation & Electrical, Sarahsville, OH 43779",Worker killed in fire and explosion at fracking site.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-01095,FY15,"Discovery Drilling, Edmond, KS 67645",Worker struck and killed by falling tool.,possible,Struck-by Object,Unclear,Struck-by Object,Not stated,check employer / context
+OSHA-01096,FY15,"Gate Petroleum Company, Jacksonville, FL 32218",Worker fatally shot during robbery.,possible,Other,N,Other,Not stated,
+OSHA-01117,FY15,"Bryan Francis Energy Services LLC, Crowley, LA 70527",Worker fatally crushed between water tank and bucket of backhoe.,likely,Caught/Crushed,Unclear,Caught/Crushed,Not stated,check employer / context
+OSHA-01130,FY15,"Helmerich and Payne International Drilling Company, Andrews, TX 79714",Worker struck and killed by pipe.,possible,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-01147,FY15,"Tri State Oil Reclaimers, Inc., Cheyenne, WY 82001",Worker killed in oil storage tank explosion.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-01153,FY15,"Easy Wash LLC, Reno, NV 89521",Worker killed in fall from scissor lift while operating gas-powered pressure washer in enclosed space.,possible,Fall,N,Fall,Not stated,
+OSHA-01171,FY15,"Duke Energy Florida Inc., Reddick, FL 32686",Worker elecrocuted while conducting diagnostic testing on transformer.,possible,Other,N,Electrocution,Hazardous Energy / Release,differs from keyword draft (Other)
+OSHA-01172,FY15,"GOT Energy Services LLC, Midland, TX 79702",Wolrer killed in vehicle collision.,possible,Vehicle/Transport,Unclear,Vehicle/Transport,Not stated,check employer / context
+OSHA-01180,FY15,"Cyclone Drilling Inc., Parachute, CO 81635",Worker struck and killed by part of high pressure line that released from it's threaded connection.,possible,Struck-by Object,Unclear,Struck-by Object,Equipment / Mechanical Failure,check employer / context
+OSHA-01205,FY15,"Erwin Resins Solutions LLC (Energy Solutions), Kingsport, TN 37662",Worker killed in fall from vault.,possible,Fall,N,Fall,Not stated,
+OSHA-01221,FY15,"Petroleum Field Services, Lochbuie, CO 80603",Worker struck and killed by truck.,possible,Struck-by Object,Y,Vehicle/Transport,Not stated,differs from keyword draft (Struck-by Object)
+OSHA-01222,FY15,"Site Energy (USA) Inc., Ray, ND 58849",Worker driving truck stuck and killed by train.,possible,Vehicle/Transport,Unclear,Vehicle/Transport,Not stated,check employer / context
+OSHA-01235,FY15,"Loomis International Inc., Brookhaven, MS 39603",Oil rig worker struck and killed by pipe.,likely,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-01252,FY15,"Eagle Natrium Llc, 15696 Energy Road State Route 2 Proctor, WV 26055",Worker died from chemical burns after being sprayed with sodium hydroxide.,possible,Fire/Explosion,N,Other,Hazardous Energy / Release,differs from keyword draft (Fire/Explosion)
+OSHA-01268,FY16,"NuStar Pipeline Operating Partnership LP, Milford, IA 51351",Worker killed in fall.,possible,Fall,Y,Fall,Not stated,
+OSHA-01307,FY16,"Haas-Anderson Construction LTD, Corpus Christi, TX 78409",One worker klled and another injured in oil tank explosion.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-01313,FY16,"All Industrial Services, Inc., Brattleboro, VT 05301",Worker killed when water tank roof collapsed.,possible,Caught/Crushed,N,Caught/Crushed,Equipment / Mechanical Failure,
+OSHA-01350,FY16,"Burnett Dairy Cooperative, Frederic, WI 54837",Worker asphyxiated from exposure to chlorine gas.,possible,Toxic/Asphyxiation,N,Toxic/Asphyxiation,Hazardous Energy / Release,
+OSHA-01357,FY16,"Norton Energy Drilling LLC, Plains, TX 79355",Two workers struck and killed by falling block on drilling rig.,likely,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-01358,FY16,"Superior Plus Energy Services Inc, Caledonia, NY 14423",Worker hospitalized for burns suffered when sparks from grinder ignited gasoline.,possible,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-01361,FY16,"Environmental Remediation Services Inc, Sabine Pass, TX 77655",Worker dismantling oil rig died after falling into the sea.,likely,Struck-by Object,Y,Fall,Not stated,differs from keyword draft (Struck-by Object)
+OSHA-01362,FY16,"Pro Oilfield Services, Midland, TX 79706",Three workers hospitalized after being burned by arc flash fom power line.,possible,Fire/Explosion,Y,Electrocution,Hazardous Energy / Release,differs from keyword draft (Fire/Explosion)
+OSHA-01363,FY16,"GE Oil and Gas ESP Inc, Goldsmith, TX 79741",Worker electrocuted while replacing computer board.,possible,Electrocution,Y,Electrocution,Hazardous Energy / Release,
+OSHA-01365,FY16,"Precision Pipeline LLC, Mount Serling, IL 62353",Worker directing traffic for road construction crew struck and killed by trailer.,possible,Struck-by Object,Unclear,Vehicle/Transport,Not stated,differs from keyword draft (Struck-by Object); check employer / context
+OSHA-01367,FY16,"Nitrous Oxide Corp, Cantonment, FL 32533",Worker killed in explosion of nitrous oxide tank.,possible,Fire/Explosion,N,Fire/Explosion,Hazardous Energy / Release,
+OSHA-01374,FY16,"Forbes Energy Services, Andrews, TX 79714",Worker struck and killed by block.,possible,Struck-by Object,Unclear,Struck-by Object,Not stated,check employer / context
+OSHA-01397,FY16,"Allied Painting Inc, Denville, NJ 07834",Worker killed in fall from water tank.,possible,Fall,N,Fall,Not stated,
+OSHA-01417,FY16,"Rock Drillers LLC
+Neola, WV 24986",Worker killed when forklift tipped over.,possible,Vehicle/Transport,N,Vehicle/Transport,Not stated,
+OSHA-01428,FY16,"Equestrian Veterinary Servicecs, P.C., Phoenix, AZ 85086",Two workers suffocated inside underground storage tank.,possible,Toxic/Asphyxiation,N,Toxic/Asphyxiation,Hazardous Energy / Release,
+OSHA-01455,FY16,"BAH Texas LLC, Livingston, TX 77351",Three kitchen workers hospitalized after being severly burned by oil from fryers.,possible,Fire/Explosion,N,Other,Not stated,differs from keyword draft (Fire/Explosion)
+OSHA-01474,FY16,"McClure Gas Station, Indianapolis, IN 46224",Worker fatally shot during robbery.,possible,Other,N,Other,Not stated,
+OSHA-01487,FY16,"G&G Enterprises & Associates, Norfolk, VA 23523",Worker died after being struck by abrassive grit used to blast clean tank.,possible,Struck-by Object,N,Struck-by Object,Not stated,
+OSHA-01500,FY16,"Energy Corporation of America, Gandeeville, WV 25243",Worker asphyxiated wile working in four-foot deep hole.,possible,Toxic/Asphyxiation,Unclear,Toxic/Asphyxiation,Hazardous Energy / Release,check employer / context
+OSHA-01559,FY16,"Pinnacle Truck Trailer & Rail LLC, Lytle, TX 78052",Two employees died from exposure to naptha fumes while working inside tank.,possible,Toxic/Asphyxiation,N,Toxic/Asphyxiation,Hazardous Energy / Release,
+OSHA-01584,FY16,"Advanced Energy LLC, Ross, ND 58776",Worker struck and killed by cantilever boom.,possible,Struck-by Object,Unclear,Struck-by Object,Not stated,check employer / context
+OSHA-01597,FY16,"Most Wanted Well Service LLC, Watford City, ND 58854",One worker killed and two others hospitalized following oil well explosion and fire.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-01626,FY16,"Ace Metals, Albuquerque, NM 87105",Worker died from burns caused by superheated oil.,possible,Fire/Explosion,N,Other,Not stated,differs from keyword draft (Fire/Explosion)
+OSHA-01666,FY16,"Arrow Drilling Company, Inc, Bloomington, TX 77951",Worker fatally crushed between trailer bed and table.,possible,Caught/Crushed,Unclear,Caught/Crushed,Not stated,check employer / context
+OSHA-01681,FY16,"Weston Engineering, Inc, Jelm, WY 82063",Worker struck and killed by drill pipe.,likely,Struck-by Object,Unclear,Struck-by Object,Not stated,check employer / context
+OSHA-01703,FY16,"W. Smith Cartage Company Inc, Bartlett, IL 60103",Worker killed in fall from top of asphalt tank.,possible,Fall,N,Fall,Not stated,
+OSHA-01753,FY16,"Keller Construction Inc, Maryville, IL 62062",Worker killed in explosion when tiller struck gas main.,possible,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-01768,FY16,"Burnette Foods, Inc., East Jordan, MI 49727",Worker killed after falling into large mix tank.,possible,Struck-by Object,N,Fall,Not stated,differs from keyword draft (Struck-by Object)
+OSHA-01814,FY16,"Galbraith Contracting Inc, Woodsboro, TX 78393",Worker killed in gas pipeline explosion.,possible,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-01815,FY16,"Goodyear Tire and Rubber Company, Danville, VA 24541",Worker died after falling into vat of boiling water and oil.,possible,Struck-by Object,N,Other,Not stated,differs from keyword draft (Struck-by Object)
+OSHA-01818,FY16,"Southcross Energy GP LLC, Woodsboro, TX 78393",Worker killed in gas pipeline explosion.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-01841,FY16,"Frazier-Simplex Inc, Lancaster, OH 43130",Worker performing maintenance in ceramic tank killed when ceiling collapsed.,possible,Caught/Crushed,N,Caught/Crushed,Equipment / Mechanical Failure,
+OSHA-01844,FY16,"Francis Drilling Fluids, Odessa, TX 79763",Woker killed in fall onto conveyer transfering sand from rail car to truck.,possible,Fall,Y,Fall,Not stated,
+OSHA-01866,FY16,"Neil Oil Co Inc, Quincy, IL 62301",Worker killed in flash fire ignited while transferring diesel fuel from storage tank.,likely,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-01880,FY16,"Majestic Petroleum Services LLC, Garden City, TX 79739",Three workers hospitalized after well explosion.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-01886,FY16,"Performance Contractors, Inc., Sergeant Bluff, IA 51054",Worker asphyxiated in oxygen deficient atmosphere of storage tank.,possible,Toxic/Asphyxiation,N,Toxic/Asphyxiation,Hazardous Energy / Release,
+OSHA-01961,FY16,"94 North Bunner Ridge Road, FAIRMONT, WV 26554",Worker struck and killed by equipment being used to relieve pressure in gas pipeline.,possible,Struck-by Object,Y,Struck-by Object,Hazardous Energy / Release,
+OSHA-02033,FY16,"Weaver Global Industries, LLC, Wharton, TX 77488",Worker killed from sever burns in gas well flash fire.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-02074,FY16,"Pioneer Oil Company, Casey, IL 62420",Worker killed when clothing caught in clutch of oil pump.,likely,Caught/Crushed,Y,Caught/Crushed,Not stated,
+OSHA-02081,FY16,"Hughes Oilfield Transportation, Odessa, TX 79765",Worker struck and killed by falling pipe.,possible,Struck-by Object,Y,Struck-by Object,Not stated,
+OSHA-02085,FY16,"Syring Trucking, Inc., Granite Falls, MN 56241",Worker died from exposure to hazardous atmosphere inside distiller tank.,possible,Other,N,Toxic/Asphyxiation,Hazardous Energy / Release,differs from keyword draft (Other)
+OSHA-02105,FY16,"Performance Piping, Fort Wayne, IN 46801",Worker struck and killed by high pressure gas line.,possible,Struck-by Object,Unclear,Struck-by Object,Hazardous Energy / Release,check employer / context
+OSHA-02116,FY16,"Ed Balis, Friendly, WV 26146",Worker on oil and gas tank died from exposure to gas vapors.,likely,Other,Y,Toxic/Asphyxiation,Hazardous Energy / Release,differs from keyword draft (Other)
+OSHA-02132,FY16,"Mammoth Energy Partners LP, Midland, TX 79707",Worker fatally crushed by falling crane.,possible,Struck-by Object,Unclear,Struck-by Object,Not stated,check employer / context
+OSHA-02155,FY16,"Sulzer Chemtech USA Inc., 39018 Hwy 3089, Donaldsonville, LA 70346",Worker died from exposure to argon while retrieving tool from tank.,possible,Other,N,Toxic/Asphyxiation,Hazardous Energy / Release,differs from keyword draft (Other)
+OSHA-02164,FY16,"Alexander Petroleum, 612 County Rd. 326, West Jourdanton, TX 78026",Worker asphyxiated while cleaning tank that previously held Petroleum Distillate.,likely,Toxic/Asphyxiation,Y,Toxic/Asphyxiation,Hazardous Energy / Release,
+OSHA-02171,FY16,"SPX Transformer Solutions Inc., Goldsboro, NC 27530",Two workers died from exposure to hazardous atmosphere inside transformer tank.,possible,Other,N,Toxic/Asphyxiation,Hazardous Energy / Release,differs from keyword draft (Other)
+OSHA-02184,FY16,"Adler Tank Rentals LLC, Salt Lake City, UT 84104",Worker fatally crushed between storage tank and powered industrial truck.,possible,Caught/Crushed,Unclear,Caught/Crushed,Not stated,check employer / context
+OSHA-02187,FY16,"Mid-Hudson Concrete Products Inc., Cold Spring, NY 10516",Worker fatally crushed by forklift during oil change.,possible,Caught/Crushed,N,Vehicle/Transport,Not stated,differs from keyword draft (Caught/Crushed)
+OSHA-02205,FY16,"Heritage Equipment Company, Lytton, IA 50561",Worker performing welding operations killed when storage tank exploded.,possible,Fire/Explosion,N,Fire/Explosion,Hazardous Energy / Release,
+OSHA-02215,FY16,"Big N Deep Ag Development Company, Bakersfield, CA 93313",Worker killed in natural gas explosion.,likely,Fire/Explosion,Unclear,Fire/Explosion,Hazardous Energy / Release,check employer / context
+OSHA-02228,FY16,"Giles & Kendall Inc., Huntsville, AL 35804",Worker killed in oil tank explosion.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-02252,FY16,"WTG East Vealmoor Gas Plant, Coahoma, TX 79511",Worker suffered fatal burns from flare stack igniter.,likely,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-02313,FY16,"Hicksgas LLC, Corinth, MS 38834",Worker struck and killed by propane tank.,possible,Struck-by Object,N,Struck-by Object,Not stated,
+OSHA-02318,FY16,"Danos & Curole Marine Contractors LLC, Gibson, LA 70356",Two workers killed when gas pipeline exploded.,possible,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
+OSHA-02320,FY16,"Furmanite America Inc., Gibson, LA 70356",Worker killed when gas pipeline exploded.,possible,Fire/Explosion,Y,Fire/Explosion,Hazardous Energy / Release,
